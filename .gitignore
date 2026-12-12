@@ -1,0 +1,11 @@
+target/
+.idea/
+.vscode/
+*.class
+*.log
+*.tmp
+
+# Local database credentials
+src/main/resources/database.properties
+.env
+.env.*
